@@ -1,3 +1,4 @@
+[![Deploy](https://github.com/legionfunn-rgb/site-cicd/actions/workflows/deploy.yml/badge.svg)](https://github.com/legionfunn-rgb/site-cicd/actions/workflows/deploy.yml)
 # StreamVibe: сайт фильмов и сериалов
 
 Одностраничный сайт с каталогом, фильтрами, регистрацией и выбором подписки.
