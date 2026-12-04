@@ -17,7 +17,7 @@ SV.CONFIG = {
   tmdbLanguage: "ru-RU",
   tmdbImageBase: "https://image.tmdb.org/t/p/w500",
   // Пути к постерам: images/posters/<id>.jpg
-  posterDir: "images/posters/"
+  posterDir: "images/"
 };
 
 /*
